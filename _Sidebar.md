@@ -1,4 +1,4 @@
-[***~Home~***](https://github.com/eyecuelab/walkertreker/wiki)
+[**Home**](https://github.com/eyecuelab/walkertreker/wiki)
 
 1. [Setting Up Your Dev Environment](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment)
 
