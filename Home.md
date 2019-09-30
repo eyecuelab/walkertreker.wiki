@@ -24,5 +24,6 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * First trouble shooting steps
 * Using Expo's tools
 * Using React Native Debugger
+### [5. ESLint & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 ### [5. A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
 ### [6. Tech Stack & Resources](https://github.com/eyecuelab/walkertreker/wiki/Tech-Stack-&-Resources)
