@@ -1,13 +1,13 @@
-## 1. Getting access to EyeCue Lab tools
+## 1. Get access to EyeCue Lab tools
 
 ### Ask EyeCue Lab for:
 * access to the Heroku Hosting (you create an account and they add you as a user)
 * access to the Postman Group for curling the API (you create an account and they add you as a user)
 * access to the Github repos @ eyecuelab/walkertreker and @ eyecuelab/walkertrekker-api
-* ENV files: this will be a folder containing the .env files for walkertreker and walkertrekker-api, sent to your email
+* ENV files: this will be a folder containing the environment files for walkertreker and walkertrekker-api, sent to your email. Walkertrekker will have .env, app.json, android keystore, google-service.json files. Walkertrekker-api will only have a .env file.
 
 
-## 2. Working with Expo 
+## 2. Get Expo Set Up
 
 Expo is "an open-source platform for making universal native apps for Android, iOS, and the web with JavaScript and React." Essentially it bootstraps React Native apps, making development easier by providing a framework for typical needs. Check out the [docs](https://docs.expo.io/versions/latest/) for more information. 
 
@@ -42,7 +42,7 @@ Use an emulator/simulator! There's a variety of tools out there for emulating ip
 **_Good luck!_**
 
     
-## 3. Connecting to the api: remote or local
+## 3. Connect to the api: remote or local
 A quick overview: the 'remote' api is hosted on Heroku, and is the published version of the Github repo @ eyecuelab/walkertrekker-api and it's corresponsing PostgreSQL database. The 'local' api will be one that you set up and run off of a local copy of the 'walkertrekker-api' repo and a copy of the PostgreSQL database. As you will learn, the FRONT_END_ENPOINT in the .env file of walkertreker is what points to either the remote api, or a local api. 
 
 **Go to the walkertrekker-api wiki to learns how to set up a local database and api**
@@ -51,10 +51,10 @@ A quick overview: the 'remote' api is hosted on Heroku, and is the published ver
 **Pre-requisite:** You need the ENV files for walkertreker and walkertrekker-api. **After that, ahead and**
 1. Clone down Walkertreker and Walkertrekker-api. 
 2. Make a new branch off of master, npm install. 
-3. Drop in the relevant .env file to the respective projects
+3. Drop in the relevant .env files to the respective projects
 
-### Discussion on the .env files
-These hold sensitive data regarding the various accounts that walkertreker uses to work. That's why you had to ask someone at EyeCue Lab for them, why they are always in every project's .gitignore list, and not available on the remote Github repos. 
+### Discussion on the environment files
+These hold sensitive data regarding the various accounts that walkertreker uses to work. That's why you had to ask someone at EyeCue Lab for them, why they are always in every project's .gitignore list, and not available on the remote Github repos. **The important file for connecting to the api is the .env file.**
 
 For **Walkertreker**, the .env should have the following fields:
 * CLIENT_APP_KEY
@@ -67,20 +67,25 @@ For **Walkertreker**, the .env should have the following fields:
 
 **To connect to the _remote_ or a _local_ api, you will be changing the value of _FRONT_END_ENDPOINT_**
 
-FRONT_END_ENDPOINT is used in `src/sagas.js` and in `src/socket.js`, but it's value is set in the .env file. See the commented out code `src/socket.js` for a list of example end points. Two things to remember:
+FRONT_END_ENDPOINT is used in `walkertreker/src/sagas.js` and in `walkertreker/src/socket.js`, but it's value is set in the .env file. It is worth noting that those two files are the only ones that communicate with the database (look for the api routes!), and therefore need the endpoint. See the commented out code `src/socket.js` for a list of example end points. Two things to remember:
 
-**1. The _remote_ endpoint is always `"https://walkertrekker.herokuapp.com"`** 
+**1. The _remote_ endpoint is always `"https://walkertrekker.herokuapp.com"`. When you use the remote endpoint, it is connecting to Heroku and you do not need to run your local copy of the api and database.** 
 
-**2. When you set up a connection to your _local_ api, the endpoint will be `"http://<your-ip-address>:5000"`**
+**2. When you set up a connection to your _local_ api, the endpoint will be `"http://<your-ip-address>:5000"`, and you will need to run your local copy of the api and database.**
 
 For example, Stuart has two local endpoints he uses: when he is at EyeCue Lab, he uses `"http://10.1.10.17:5000"`, and when he works from home he uses `"http://192.168.0.46:5000"`. **The port is always 5000.** This is because the server set up in walkertrekker-api, located at `walkertrekker-api/server.js`, listens on port 5000. 
 
 ### --->Check out the walkertrekker-api wiki to learn about running the api and database locally <---
     
 ## 4. App.json vs fake-app.json vs package.json
-    
-## 5. Local state: how to clear, how to persist
 
-## 6. Working with ESLint
+## App.json
+This is where the Expo options are configured. If you change it, you will need to manually share the contents of app.json with your work partner, as it is not pushed to remote with everything else. See the Expo [docs](https://docs.expo.io/versions/latest/workflow/configuration/) on App.json.
 
+## fake-app.json
+This originated from Joe and Josh, apparently a necessary thing for some aspect of the project. You could follow-up with Joe about this. It has zero effect on the project, and can be ignored.
 
+## package.json
+You know what this is! General project configurations and where your dependencies are listed.
+
+### Now you are ready to boot up walkertreker! 
