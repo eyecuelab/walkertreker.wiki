@@ -2,7 +2,7 @@
 
 ## In this guide you will find information on:
 
-### 1. Setting up your dev environment
+[Go To Setting Up Your Dev Environment](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment)
 * Getting access to EyeCue Lab tools
 * Working with Expo
 * Working with ESLint
