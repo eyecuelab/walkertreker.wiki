@@ -11,16 +11,18 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * Connecting to the api: remote or local
 * App.json vs fake-app.json vs package.json 
 * Local state: how to clear, how to persist
-### [2. Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+### [2. Serve It Up!](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
+
+### [3. Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 * MVPs: Get Ready for These Most Valuable ~Players~ _Tools_ !
 * TRY reloading js bundle 
 * start expo with cleared cache `expo start -c`
 * check endpoints
 * Socket Connection
 * Timeout when loading bundle: refresh, refresh, refresh
-### [3. Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
+### [4. Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 * First trouble shooting steps
 * Using Expo's tools
 * Using React Native Debugger
-### [4. A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
-### [5. Tech Stack & Resources](https://github.com/eyecuelab/walkertreker/wiki/Tech-Stack-&-Resources)
+### [5. A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
+### [6. Tech Stack & Resources](https://github.com/eyecuelab/walkertreker/wiki/Tech-Stack-&-Resources)
