@@ -1,4 +1,6 @@
-# Welcome to the walkertreker wiki!
+# Welcome to the Walkertreker wiki!
+
+This wiki is intended for EyeCue Lab interns working on the Walkertreker project, an app built in React Native for iOS and Android. This wiki covers the broad scope of the project's tech stack, setting up a dev environment, and has many helpful tips. 
 
 ## In this guide you will find information on:
 
