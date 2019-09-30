@@ -10,7 +10,6 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * Working with ESLint
 * Connecting to the api: remote or local
 * App.json vs fake-app.json vs package.json 
-* Local state: how to clear, how to persist
 ### [2. Serve It Up!](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
 
 ### [3. Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
