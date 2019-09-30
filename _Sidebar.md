@@ -6,14 +6,16 @@
 * [Connect to the api: remote or local](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#3-connect-to-the-api-remote-or-local)
 * [App.json vs fake-app.json vs package.json](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#4-appjson-vs-fake-appjson-vs-packagejson)
 
-2. [Serve It Up!](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
+3. [Serve It Up!](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
 
-2. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+4. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 
-3. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
+5. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 
-4. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
+6. [ESLint & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
-5. [Tech Stack & Resources](https://github.com/eyecuelab/walkertreker/wiki/Tech-Stack-&-Resources)
+7. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
+
+8. [Tech Stack & Resources](https://github.com/eyecuelab/walkertreker/wiki/Tech-Stack-&-Resources)
 
 
