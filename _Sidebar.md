@@ -6,13 +6,17 @@
 * [Connect to the api: remote or local](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#3-connect-to-the-api-remote-or-local)
 * [App.json vs fake-app.json vs package.json](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#4-appjson-vs-fake-appjson-vs-packagejson)
 
-3. [Serve It Up!](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
+2. [Serve It Up!](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
+* [Before You Start](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#1-before-your-start)
+* [`Expo Start`](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#2-expo-start)
+* [Common Errors/Warnings](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#3-common-errorswarnings--what-to-do)
+* [Next Steps](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#4-next-steps)
 
-4. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+3. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 
-5. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
+4. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 
-6. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
+5. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
 
 6. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
