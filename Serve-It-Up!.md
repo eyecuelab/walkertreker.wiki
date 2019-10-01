@@ -57,7 +57,7 @@ There are many errors that happen because of **connection time-outs when you the
 
 ### If you see any of the following screens: 
 <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/error-dev-server.JPG" alt="error-dev-server" width="23%" height="auto"> <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/error-runtime.JPG" alt="error-runtime-debugging" width="23%" height="auto"> <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/error-tryagain.JPG" alt="try-again" width="23%" height="auto"> <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/error-reload-bridge.JPG" alt="error-reload-bridge" width="23%" height="auto">
-### --> _Hit Reload or Hit Try Again!!!_
+### --> _Hit Reload JS or Hit Try Again!!!_
 ### --> _Do it multiple times!!!_
 
 ### Fixing Mystery Bugs
