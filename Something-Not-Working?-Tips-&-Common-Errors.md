@@ -1,7 +1,7 @@
 # MVPs: Get Ready for These Most Valuable ~Players~ _Tools_!
 Here's a list of common errors, and general suggestions on what to do when developing with Expo.
 
-## 1. Reload Js / Try Again
+## 1. Reload JS / Try Again
 There are many errors that happen because of **connection time-outs when you the app is loading**. This is not because your project is broken! This could happen when:
 * building the initial JavaScript bundle, or when you close your connection
 * starting/shutting down the debugger
@@ -23,22 +23,29 @@ _**Regardless, it's always a good measure to delete + reinstall node_modules and
 
 ## 3. Pro-Tip: Get a Fresh Start With Expo
 When you load your project onto Expo-Client, it keeps it in its cache. If you find that you're updated code is not being shown on your phone, this is likely because Expo is booting up the project saved in its cache. There are two things to do about this: 
-* When running `expo start`, make sure that your Expo-Client App is shut down, not just backgrounded.
+* When running `expo start`, make sure that your Expo-Client App is shut down, not just back-grounded. Doing this ensures that Expo is not just rerunning the project you already have loaded.
 * Try booting your project by running `expo start -c`. This clears Expo's cache. Your project will take longer to load, because it needs to build the project from scratch.
 
 ## 4. Check Your .env Endpoints
 This is self-explanatory: make sure that your endpoints are pointing where they should. To set up your local api and database, head over to the [walkertrekker-api wiki](https://github.com/eyecuelab/walkertrekker-api/wiki). To review font-end endpoints, checkout out [Connect to the api: remote or local](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#3-connect-to-the-api-remote-or-local).
 
 ## 5. Two common warnings and their solutions
+### Websocket connection warning
+<img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/warning-WebSocket-connection.png" alt="websocket-connection-warning">
 
+We dealt with this the majority of our development. See this Github [thread](https://github.com/socketio/socket.io-client/issues/1290). The solution as per the thread was to run:
 
-There are two big tips here: it's always a good idea to shut down your expo-client app when rebooting your project, Running `expo start -c` clears the React Native packager cache. Run this command when you are starting expo if:
-* You don't see changes/updates you've added to the code
-* 
+`npm un socket.io-client`
 
-    MVPs: Get Ready for These Most Valuable Players Tools !
-    TRY reloading js bundle
-    start expo with cleared cache expo start -c
-    check endpoints
-    Socket Connection
-    Timeout when loading bundle: refresh, refresh, refresh
+`npm i socket.io-client@2.1.1`
+
+### View Manager warning
+<img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/warning-view-manager.png" alt="view-manager-warning">
+
+This warning popped up after moving from Expo SDK 33 to Expo SDK 34 & 35. See this Github [thread](https://github.com/kmagiera/react-native-gesture-handler/issues/742). The solution as per the thread was to run:
+
+`npm un react-native-gesture-handler`
+ 
+`expo install react-native-gesture-handler`
+
+## Good Luck!
