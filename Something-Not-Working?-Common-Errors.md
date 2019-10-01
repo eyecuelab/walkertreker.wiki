@@ -1,1 +1,0 @@
-Here's a list of common errors, and general suggestions on what to do when developing with expo.
