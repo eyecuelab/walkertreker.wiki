@@ -12,6 +12,8 @@
 
 5. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 
+6. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
+
 6. [ESLint & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
 7. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
