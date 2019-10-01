@@ -1,3 +1,5 @@
+> “Have you tried turning it off… and throwing your computer through the window?”
+
 # MVPs: Get Ready for These Most Valuable ~Players~ _Tools_!
 Here's a list of common errors, and general suggestions on what to do when developing with Expo.
 
