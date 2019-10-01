@@ -88,4 +88,6 @@ This originated from Joe and Josh, apparently a necessary thing for some aspect 
 ## package.json
 You know what this is! General project configurations and where your dependencies are listed.
 
+## 5. `expo install` vs `npm install`
+
 ### Now you are ready to boot up walkertreker! 
