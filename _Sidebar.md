@@ -14,7 +14,7 @@
 
 6. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
 
-6. [ESLint & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
+6. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
 7. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
 
