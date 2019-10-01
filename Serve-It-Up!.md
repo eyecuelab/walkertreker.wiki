@@ -61,15 +61,17 @@ There are many errors that happen because of **connection time-outs when you the
 ### --> _Do it multiple times!!!_
 
 ### Fixing Mystery Bugs
-If there are errors with imports, or something is not loading or something that's missing, this is **either due to actual errors in the code base** (and you should hunt down that bug!), or possibly **some error in your in your package-lock or node_modules**. 
+If there are errors with imports, or something is not loading or something that's missing, this is: 
+* **either due to actual errors in the code base** (and you should hunt down that bug!)
+* or possibly **some error in your in your package-lock or node_modules**. 
 
-### It's always a good idea to delete node_modules and try rebuilding the bundle. If that doesn't work, try also deleting package-lock.json and running `npm install`. The package-lock contains all the versions of your dependencies' sub-dependencies, so re-installing can refresh the project in a positive way. There's also opportunity for a fresh install to break your project's inter-dependencies.
+### It's typically a good idea to delete node_modules and try rebuilding the bundle. If that doesn't work, try also deleting package-lock.json and running `npm install`. The package-lock contains all the versions of your dependencies' sub-dependencies, so re-installing can refresh the project in a positive way. There's also opportunity for a fresh install to break your project's inter-dependencies.
 
-_Regardless, it's always a good measure to delete + reinstall node_modules and/or package-lock.json._
+_**Regardless, it's always a good measure to delete + reinstall node_modules and/or package-lock.json.**_
 
 # 4. Next Steps
 
-Learn about helpful tips to work with local state (Redux + Sagas), such as loading a specific game or clearing local state, by checking out[Managing Local state](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
+Learn about helpful tips to work with local state (Redux + Sagas), such as loading a specific game or clearing local state, by checking out [Managing Local state](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
 
 Learn about working with ESLint & PropTypes by navigating to [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
