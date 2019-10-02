@@ -16,7 +16,11 @@
 * [Phone Number & Name Requirements](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#1-phone-number--name)
 * [Postman /APIDoc](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#2-postman-apidoc)
 
-4. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+4. [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+* Reload JS / Try Again
+* Delete Node_Modules/Package-Lock, Reinstall, Restart
+*
+*
 
 5. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 
