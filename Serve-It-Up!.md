@@ -47,6 +47,9 @@ This is what your project should look like as it is loading up. Arriving to the 
 
 <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/proj-loading.JPG" alt="project-loading" width="30%" height="auto">---><img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/proj-loading2.JPG" alt="project-loading-step-two" width="30%" height="auto">---><img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/home-screen.JPG" alt="home-screen-success text" width="30%" height="auto">
 
+### These are the typical console.logs at start-up:
+<img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/start-console.logs.png" alt="start-up-consolelog">
+
 # 3. Common Errors/Warnings & What To Do
 
 ### Above all else:
@@ -69,7 +72,25 @@ If there are errors with imports, or something is not loading or something that'
 
 _**Regardless, it's always a good measure to delete + reinstall node_modules and/or package-lock.json.**_
 
-# 4. Next Steps
+# 6. Expo-Client Dev Menu
+> Shake it, shake it, shake it, shake it, shake it, shake it, shake it, shake it, shake it, shake it like a Polaroid picture!
+
+When you are inside walkertreker on your phone, you can access the [development mode menu](https://docs.expo.io/versions/latest/workflow/development-mode/) by... you guessed it, shaking your phone! Not quite like a polaroid in Andre 3000's "Hey Ya", but pretty close! Sometimes it takes a second, but it does show up.
+
+See the photos below for all the options:
+* **Reload JS Bundle:** when you need a refresh
+* **Show Perf Monitor:** not sure what this does
+* **Disable Live Reload:** stops a reload every time you save in the project
+* **Debug Remote JS:** toggles either Expo's remote debugger, or React-Native-Debugger if you've installed and configured it. Checkout out the section on [debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging) for more information
+* **Toggle Element Inspector:** a very cool tool that makes remote debugging even more powerful by allowing you to target elements on the screen and learn about their properties
+
+-->**Note: When in Toggle Element Inspector Mode, you can select "Perf" from the menu items to turn on interactions with the screen. As in, you're button touch won't select it as an element, but click it as the button it is.**
+
+**First photo is the dev menu, second two photos are with toggle element inspector on, showing its menu options.**
+<img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/dev-menu.JPG" alt="dev-menu" width="30%" height="auto">  <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/toggle-inspector.JPG" alt="error-runtime-debugging" width="30%" height="auto">  <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/toggle-inspector-network.JPG" alt="try-again" width="30%" height="auto"> 
+
+
+# 5. Next Steps
 
 * Learn about creating a player [here](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player)
 
