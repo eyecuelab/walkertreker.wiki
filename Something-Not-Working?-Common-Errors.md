@@ -27,12 +27,28 @@ _**Regardless, it's usually always a good first measure to delete + reinstall no
 ## 3. Check Your Endpoints
 This is self-explanatory. If you are running the api locally, make sure your database servers are running. See the section on [endpoints](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#3-connect-to-the-api-remote-or-local).
 
-## 4. `Expo start` vs `Expo start -c`
+## 4. Getting a Fresh Bundle for Expo
+When you build your JS Bundle and send it over to your Expo-Client App, it keeps a copy of that bundle locally on your phone. Expo does this to speed up development. If you notice that you are not seeing changes you've made, or you want to be certain you are loading up your latest bundle make sure to do the following:
+* Before you run `expo start`, make sure the Expo-Client App is shut down, not just back-grounded.
+* Consider using **`Expo start -c`**. This `-c` option clears the Expo cache. It takes longer to load the bundle, because it is no longer building off of the cache.
 
-## 5. Two common Warnings & their solutions
+## 5. Case Study: Two Common Warnings & Their Solutions
+### Unrecognized Websocket Connection
+<img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/warning-WebSocket-connection.png" alt="warning-websocket-connection">
 
-    TRY reloading js bundle
-    start expo with cleared cache expo start -c
-    check endpoints
-    Socket Connection
-    Timeout when loading bundle: refresh, refresh, refresh
+This warning happened to us since day 1. See this [Github thread](https://github.com/socketio/socket.io-client/issues/1290) for more discussion. We followed a solution suggested in that thread:
+* `npm un socket.io-client`
+* `npm i socket.io-client@2.1.1` Running this install makes sure the package version is exactly at 2.1.1, which seems to not throw the warning.
+
+### Accessing View Manager...
+<img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/warning-view-manager.png" alt="warning-view-manager">
+
+This warning happened when we upgraded from Expo SDK 34 and to SDK 35. See this [Github thread](https://github.com/kmagiera/react-native-gesture-handler/issues/742) for more discussion. We followed a solution suggested in that thread:
+* make sure you have the latest expo-cli (if you have >=3.1.0, you can skip this) `npm i -g expo@latest`
+* remove your node_modules and package-lock.json (just to be sure)
+* check if you have `react-native-gesture-handler` listed already (if so **remove it**) `npm un react-native-gesture-handler`
+* use expo to install the appropriate version `expo install react-native-gesture-handler`
+* start expo with a clean cache `expo start -c`
+
+### Check Out the Section on [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging) 
+### Good Luck!
