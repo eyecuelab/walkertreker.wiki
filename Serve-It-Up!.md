@@ -84,11 +84,14 @@ See the photos below for all the options:
 * **Debug Remote JS:** toggles either Expo's remote debugger, or React-Native-Debugger if you've installed and configured it. Checkout out the section on [debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging) for more information
 * **Toggle Element Inspector:** a very cool tool that makes remote debugging even more powerful by allowing you to target elements on the screen and learn about their properties
 
--->**Note: When in Toggle Element Inspector Mode, you can select "Perf" from the menu items to turn on interactions with the screen. As in, you're button touch won't select it as an element, but click it as the button it is.**
-
 **First photo:** the dev menu
 
-**Second & Third photos:** view of Toggle Element Inspector on, showing its menu options.
+**Second & Third photos:** view of Toggle Element Inspector on, showing its menu options:
+* **Inspect:** Select an element on the screen to learn about it.
+* **Perf:** This turns on interactions with the screen. As in, you're button touch won't select it as an element, but click it as the button it is.
+* **Network:** List of network activity.
+* **Touchables:** Shows areas of screen that respond to touch.
+**_Note_**: You can have multiple menu options selected at once.
 
 <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/dev-menu.JPG" alt="dev-menu" width="30%" height="auto"> <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/toggle-inspector.JPG" alt="error-runtime-debugging" width="30%" height="auto"> <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/toggle-inspector-network.JPG" alt="try-again" width="30%" height="auto"> 
 
