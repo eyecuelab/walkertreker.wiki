@@ -19,10 +19,10 @@
 4. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
 * [The Low Down](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#the-low-down)
 * [Tools To Manage Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#tools-to-manage-local-state)
-1. [How State Is Persisted](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#1-how-state-is-persisted)
-2. [Loading a Specific Campaign and Player](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#2-loading-a-specific-campaign-and-player)
-3. [How to Clear Persisted State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#3-how-to-clear-persisted-state)
-4. [A Note About Middlewares](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#4-a-note-about-middlewares)
+* [How State Is Persisted](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#1-how-state-is-persisted)
+* [Loading a Specific Campaign and Player](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#2-loading-a-specific-campaign-and-player)
+* [How to Clear Persisted State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#3-how-to-clear-persisted-state)
+* [A Note About Middlewares](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#4-a-note-about-middlewares)
 
 5. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
