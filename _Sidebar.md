@@ -25,6 +25,8 @@
 * [A Note About Middlewares](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State#4-a-note-about-middlewares)
 
 5. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint,-Husky-&-PropTypes)
+* [ESLint & Husky](https://github.com/eyecuelab/walkertreker/wiki/ESLint,-Husky-&-PropTypes#1-eslint--husky)
+* [PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint,-Husky-&-PropTypes#2-proptypes)
 
 6. [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 * [Reload JS / Try Again](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#1-above-all-else)
