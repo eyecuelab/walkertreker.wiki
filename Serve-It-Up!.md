@@ -86,7 +86,9 @@ See the photos below for all the options:
 
 -->**Note: When in Toggle Element Inspector Mode, you can select "Perf" from the menu items to turn on interactions with the screen. As in, you're button touch won't select it as an element, but click it as the button it is.**
 
-**First photo is the dev menu, second two photos are with toggle element inspector on, showing its menu options.**
+**First photo:** the dev menu
+
+**Second & Third photos:** view of Toggle Element Inspector on, showing its menu options.
 
 <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/dev-menu.JPG" alt="dev-menu" width="30%" height="auto"> <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/toggle-inspector.JPG" alt="error-runtime-debugging" width="30%" height="auto"> <img src="https://github.com/eyecuelab/walkertreker/blob/doc-pics/toggle-inspector-network.JPG" alt="try-again" width="30%" height="auto"> 
 
