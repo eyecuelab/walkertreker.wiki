@@ -71,8 +71,10 @@ _**Regardless, it's always a good measure to delete + reinstall node_modules and
 
 # 4. Next Steps
 
-Learn about helpful tips to work with local state (Redux + Sagas), such as loading a specific game or clearing local state, by checking out [Managing Local state](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
+* Learn about creating a player [here](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player)
 
-Learn about working with ESLint & PropTypes by navigating to [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
+* Learn about helpful tips to work with local state (Redux + Sagas), such as loading a specific game or clearing local state, by checking out [Managing Local state](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
 
-For more info on errors and warnings, see [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+* Learn about working with ESLint & PropTypes by navigating to [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
+
+* For more info on errors and warnings, see [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
