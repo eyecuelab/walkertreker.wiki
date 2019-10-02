@@ -32,7 +32,7 @@ _**Regardless, it's usually always a good first measure to delete + reinstall no
 ### Case Study To Prove My Point
 In the upgrade from Expo SDK 34 to SDK 35, I got an error that crashed the project. It said it could not load our custom fonts, check that we are importing Font.loadAsync. I checked and rechecked: app.json reflected the current state of the project, Font.loadAsync was being called properly, there were no cited breaking changes with Fonts in the documentation about upgrading in Expo SDK 35, and I did not change any code that would cause this break.
 
-The solution? **Delete node_modules and package-lock.json, reinstall, start expo with a [cleared cache]((https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#4-getting-a-fresh-bundle-for-expo))
+--> The solution? **Delete node_modules and package-lock.json, reinstall, start expo with a [cleared cache.]((https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#4-getting-a-fresh-bundle-for-expo))**
 
 ## 3. Check Your Endpoints
 This is self-explanatory. If you are running the api locally, make sure your database servers are running. See the section on [endpoints](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#3-connect-to-the-api-remote-or-local).
