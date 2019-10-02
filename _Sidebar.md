@@ -13,7 +13,7 @@
 * [Next Steps](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#4-next-steps)
 
 3. [Creating a New Player](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player)
-* [Phone Number & Name](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#1-phone-number--name)
+* [Phone Number & Name Requirements](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#1-phone-number--name)
 * [Postman /APIDoc](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#2-postman-apidoc)
 
 4. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
