@@ -13,7 +13,7 @@
 
 --> Expo will generate a QR code for the project in your terminal
 
---> Expo will automatically open its **Metro Bundler**
+--> Expo will automatically open its **Metro Bundler** and likely also its **DevTools** for debugging. See [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging) for more information on devtools
 
 --> The information in the terminal and Metro Bundler are virtually the same
 
@@ -78,3 +78,5 @@ _**Regardless, it's always a good measure to delete + reinstall node_modules and
 * Learn about working with ESLint & PropTypes by navigating to [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
 * For more info on errors and warnings, see [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+
+* Set up the coolest debugger out there: [React-Native-Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
