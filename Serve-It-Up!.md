@@ -13,7 +13,7 @@
 
 --> Expo will generate a QR code for the project in your terminal
 
---> Expo will automatically open its **Metro Bundler** and likely also its **DevTools** for debugging. See [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging) for more information on devtools
+--> Expo will automatically open its **Metro Bundler**, also known as **DevTools**. If it doesn't automatically open you can press the key `d` in your terminal and it should open the dev tools.
 
 --> The information in the terminal and Metro Bundler are virtually the same
 
