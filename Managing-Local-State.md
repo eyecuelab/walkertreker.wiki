@@ -7,7 +7,7 @@ It is important for you to understand how state works. Learn from the resources 
 * The Redux Action Types are located in `walkertreker/arc/constants/actionTypes.js`
 * The Redux Reducers are located in `walkertreker/src/store/reducers`
 * The Redux Sagas are located in `walkertreker/src/sagas.js`
-* The Redux store and persistor are located in `walkertreker/src/store/index.js`
+* The Redux Store and persistor are located in `walkertreker/src/store/index.js`
 
 # Tools to Manage Local State
 ### An In-Depth Look At `walkertreker/src/store/index.js`
