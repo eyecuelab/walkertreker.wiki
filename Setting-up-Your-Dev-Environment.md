@@ -89,5 +89,8 @@ This originated from Joe and Josh, apparently a necessary thing for some aspect 
 You know what this is! General project configurations and where your dependencies are listed.
 
 ## 5. `expo install` vs `npm install`
+I'm assuming you are familiar with `npm install`. `expo install` is the same as npm, but specific to Expo dependencies. You can use `expo install` to install other non-expo packages. When you do this, Expo knows what version to install based on your SDK, something that `npm install` does not do. Two examples: 
+* When upgrading to a more recent SDK, after running `expo start` some of the first terminal outputs were about how some Expo dependency versions were not correct and to run the command `expo install <package-name>` and that it will automatically know what version to install
+* There was a case to fix a bug with UI manager which involved `npm uninstalling react-native-gesture-handler` and running`expo install react-native-gesture-handler`. See [this part](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#5-two-common-warnings--their-solutions) of the wiki to learn more about that bug.
 
-### Now you are ready to boot up walkertreker! 
+## 6. Now you are ready to [boot up](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!) walkertreker! 
