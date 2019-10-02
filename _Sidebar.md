@@ -12,16 +12,20 @@
 * [Common Errors/Warnings](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#3-common-errorswarnings--what-to-do)
 * [Next Steps](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#4-next-steps)
 
-3. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+3. [Creating a New Player](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player)
+* [Phone Number & Name](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#1-phone-number--name)
+* [Postman /APIDoc](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#2-postman-apidoc)
 
-4. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
+4. [Something Not Working? Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 
-5. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
+5. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 
-6. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
+6. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
 
-7. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
+7. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
 
-8. [Tech Stack & Resources](https://github.com/eyecuelab/walkertreker/wiki/Tech-Stack-&-Resources)
+8. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
+
+9. [Tech Stack & Resources](https://github.com/eyecuelab/walkertreker/wiki/Tech-Stack-&-Resources)
 
 
