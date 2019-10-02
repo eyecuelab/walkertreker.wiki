@@ -63,7 +63,7 @@ There are many errors that happen because of **connection time-outs when you the
 ### --> _Hit Reload JS or Hit Try Again!!!_
 ### --> _Do it multiple times!!!_
 
-### Fixing Mystery Bugs
+### Fixing Mystery Bugs:
 If there are errors with imports, or something is not loading or something that's missing, this is: 
 * **either due to actual errors in the code base** (and you should hunt down that bug!)
 * or possibly **some error in your in your package-lock or node_modules**. 
