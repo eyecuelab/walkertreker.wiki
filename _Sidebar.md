@@ -11,6 +11,7 @@
 * [Before You Start](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#1-before-your-start)
 * [`Expo Start`](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#2-expo-start)
 * [Common Errors/Warnings](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#3-common-errorswarnings--what-to-do)
+* [Expo-Client Dev Menu](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#4-expo-client-dev-menu)
 * [Next Steps](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#4-next-steps)
 
 3. [Creating a New Player](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player)
