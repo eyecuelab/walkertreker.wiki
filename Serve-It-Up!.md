@@ -86,7 +86,7 @@ See the photos below for all the options:
 
 **First photo:** the dev menu
 
-**Second & Third photos:** view of Toggle Element Inspector on, showing its menu options:
+**Second & Third photos:** view of **Toggle Element Inspector** on, showing its menu options:
 * **Inspect:** Select an element on the screen to learn about it.
 * **Perf:** This turns on interactions with the screen. As in, you're button touch won't select it as an element, but click it as the button it is.
 * **Network:** List of network activity.
