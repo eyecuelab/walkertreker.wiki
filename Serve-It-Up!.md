@@ -72,7 +72,7 @@ If there are errors with imports, or something is not loading or something that'
 
 _**Regardless, it's always a good measure to delete + reinstall node_modules and/or package-lock.json.**_
 
-# 6. Expo-Client Dev Menu
+# 4. Expo-Client Dev Menu
 > Shake it, shake it, shake it, shake it, shake it, shake it, shake it, shake it, shake it, shake it like a Polaroid picture!
 
 When you are inside walkertreker on your phone, you can access the [development mode menu](https://docs.expo.io/versions/latest/workflow/development-mode/) by... you guessed it, shaking your phone! Not quite like a polaroid in Andre 3000's "Hey Ya", but pretty close! Sometimes it takes a second, but it does show up.
