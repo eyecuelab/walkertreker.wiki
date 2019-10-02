@@ -5,6 +5,7 @@
 * [Get Expo set up](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#2-get-expo-set-up)
 * [Connect to the api: remote or local](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#3-connect-to-the-api-remote-or-local)
 * [App.json vs fake-app.json vs package.json](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#4-appjson-vs-fake-appjson-vs-packagejson)
+* [`npm install` vs `expo install`](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment#5-expo-install-vs-npm-install)
 
 2. [Serve It Up!](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
 * [Before You Start](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#1-before-your-start)
