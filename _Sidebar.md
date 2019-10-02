@@ -18,9 +18,9 @@
 
 4. [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 * [Reload JS / Try Again](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#1-above-all-else)
-* [Delete Node_Modules/Package-Lock, Reinstall, Restart](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#2-fixing-mystery-bugs)
+* [Delete, Reinstall, Restart](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#2-fixing-mystery-bugs)
 * [Check Your Endpoints](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#3-check-your-endpoints)
-* [Getting a Fresh Bundle for Expo](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#4-getting-a-fresh-bundle-for-expo)
+* [Getting a Fresh Bundle for Expo: `expo start -c`](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#4-getting-a-fresh-bundle-for-expo)
 * [Case Study: Two Common Warnings & Their Solutions](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#5-case-study-two-common-warnings--their-solutions)
 
 5. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
