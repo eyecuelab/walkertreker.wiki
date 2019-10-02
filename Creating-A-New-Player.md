@@ -1,4 +1,4 @@
-# 1. Phone Number & Name
+# 1. Phone Number & Name Requirements
 * The phone number you input has to be 10 digits
 * The area code has to be a real area code from the US or Canada
 * The rest of the numbers can be whatever you want
