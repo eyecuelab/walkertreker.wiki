@@ -16,18 +16,18 @@
 * [Phone Number & Name Requirements](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#1-phone-number--name)
 * [Postman /APIDoc](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player#2-postman-apidoc)
 
-4. [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+4. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
+
+5. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
+
+6. [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 * [Reload JS / Try Again](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#1-above-all-else)
 * [Delete, Reinstall, Restart](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#2-fixing-mystery-bugs)
 * [Check Your Endpoints](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#3-check-your-endpoints)
 * [Getting a Fresh Bundle for Expo: `expo start -c`](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#4-getting-a-fresh-bundle-for-expo)
 * [Case Study: Two Common Warnings & Their Solutions](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#5-case-study-two-common-warnings--their-solutions)
 
-5. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
-
-6. [Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
-
-7. [ESLint, Husky & PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint-&-PropTypes)
+7. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 
 8. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
 
