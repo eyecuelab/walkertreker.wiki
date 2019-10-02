@@ -20,7 +20,12 @@ If there are errors with imports, or something is not loading or something's mis
 --> In this case the error message will point to the issue (and you should hunt down that bug!)
 * or possibly **some error in your in your package-lock or node_modules**. 
 
---> **In the second case, it's typically a good idea to delete node_modules and try rebuilding the bundle. If that doesn't work, try also deleting package-lock.json and running `npm install`. The package-lock contains all the versions of your dependencies' sub-dependencies, so re-installing can refresh the project in a positive way. There's also opportunity for a fresh install to break your project's inter-dependencies.**
+--> In the second case, it's typically a good idea to:
+1. **delete node_modules and try rebuilding the bundle.** 
+2. **If that doesn't work, try also deleting package-lock.json and running `npm install`.** 
+3. **And start expo [with a cleared cache](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#4-getting-a-fresh-bundle-for-expo) `expo start -c`**
+
+The package-lock contains all the versions of your dependencies' sub-dependencies, so re-installing can refresh the project in a positive way. There's also opportunity for a fresh install to break your project's inter-dependencies.
 
 _**Regardless, it's usually always a good first measure to delete + reinstall node_modules and/or package-lock.json.**_
 
