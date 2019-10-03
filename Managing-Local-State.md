@@ -58,6 +58,6 @@ The picture below shows where the store is created and how middlewares like Redu
 * **Blue Arrow:** this points to where the RND and Sagas middlewares are combined and put into the store
 
 ### To learn more about the code in the red box, go to the Redux DevTools Extension [Github](https://github.com/zalmoxisus/redux-devtools-extension#12-advanced-store-setup).
-### To learn more about the awesome **React-Native-Debugger** go to the walkertrekker wiki [section on debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging), and check out the RND [Github](https://github.com/jhen0409/react-native-debugger)
+### To learn more about the awesome **React-Native-Debugger** go to the walkertreker wiki [section on debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging), and check out the RND [Github](https://github.com/jhen0409/react-native-debugger)
 
 [[https://github.com/eyecuelab/walkertreker/blob/doc-pics/apply-middleware.png|alt=redux-middlewares]]
