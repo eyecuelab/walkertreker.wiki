@@ -43,4 +43,4 @@
 * [Using React-Native-Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#3-using-react-native-debugger)
 * [Installing/Running React-Native-Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#4-installing-and-running-react-native-debugger) 
 
-8. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!
+8. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
