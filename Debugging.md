@@ -73,4 +73,4 @@ This follows the instructions in the [docs](https://github.com/jhen0409/react-na
 7. Shake the phone to open the Expo-Client Dev Menu ([here](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!#4-expo-client-dev-menu) is its explanation), and select **Remote Debug JS** 
 8. Navigate back to your RND window listening on Port 19001, and you should see your phone connected and RND logging output.
 
-## And that's debugging for you!
+## Happy Debugging!
