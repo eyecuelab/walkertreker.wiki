@@ -41,7 +41,7 @@ Background Fetch: on sdk 35 and 33
 
 **--> Anywhere there is a question mark means that the statement is uncertain and needs to be verified.**
 
-1. Player Creates a character
+1. Player Creates a character, inputting name and phone number. Clicking submit creates a player object in the database. An ExponentPushToken is assigned, and there is only one per phone (not per phone number).
 2. Player sets up a Campaign that has variable difficulty options
 3. Player invites friends via selecting from a list of their contacts generated in the app. Those selected phone numbers are sent a text. See #18.
 4. Friends follow text link to download app, create a player and join campaign
