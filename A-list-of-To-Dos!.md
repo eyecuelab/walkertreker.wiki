@@ -4,4 +4,8 @@
 
 2. Figure out End-Game logic: does it work? 
 
-3. ...
+3. Make exit-game options for hosting during capaign staging (search code for "abandon" and you will find relevant code)
+
+4. enable use of avatars (search code for "avatars" and you will find relevant code)
+
+5. ...
