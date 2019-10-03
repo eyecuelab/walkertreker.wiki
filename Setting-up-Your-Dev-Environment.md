@@ -4,7 +4,7 @@
 * access to the Heroku Hosting (you create an account and they add you as a user)
 * access to the Postman Group for curling the API (you create an account and they add you as a user)
 * access to the Github repos @ eyecuelab/walkertreker and @ eyecuelab/walkertrekker-api
-* ENV files: this will be a folder containing the environment files for walkertreker and walkertrekker-api, sent to your email. Walkertrekker will have .env, app.json, android keystore, google-service.json files. Walkertrekker-api will only have a .env file.
+* ENV files: this will be a folder containing the environment files for walkertreker and walkertrekker-api, sent to your email. Walkertreker will have .env, app.json, android keystore, google-service.json files. Walkertrekker-api will only have a .env file.
 
 
 ## 2. Get Expo Set Up
@@ -45,7 +45,7 @@ Use an emulator/simulator! There's a variety of tools out there for emulating ip
 ## 3. Connect to the api: remote or local
 A quick overview: the 'remote' api is hosted on Heroku, and is the published version of the Github repo @ eyecuelab/walkertrekker-api and it's corresponsing PostgreSQL database. The 'local' api will be one that you set up and run off of a local copy of the 'walkertrekker-api' repo and a copy of the PostgreSQL database. As you will learn, the FRONT_END_ENPOINT in the .env file of walkertreker is what points to either the remote api, or a local api. 
 
-**Go to the walkertrekker-api wiki to learns how to set up a local database and api**
+**Go to the [walkertrekker-api wiki](https://github.com/eyecuelab/walkertrekker-api/wiki) to learns how to set up a local database and api**
 
 ### First Thing's First: 
 **Pre-requisite:** You need the ENV files for walkertreker and walkertrekker-api. **After that, ahead and**
@@ -75,7 +75,7 @@ FRONT_END_ENDPOINT is used in `walkertreker/src/sagas.js` and in `walkertreker/s
 
 For example, Stuart has two local endpoints he uses: when he is at EyeCue Lab, he uses `"http://10.1.10.17:5000"`, and when he works from home he uses `"http://192.168.0.46:5000"`. **The port is always 5000.** This is because the server set up in walkertrekker-api, located at `walkertrekker-api/server.js`, listens on port 5000. 
 
-### --->Check out the walkertrekker-api wiki to learn about running the api and database locally <---
+### --->Check out [the walkertrekker-api wiki](https://github.com/eyecuelab/walkertrekker-api/wiki) to learn about running the api and database locally <---
     
 ## 4. App.json vs fake-app.json vs package.json
 
