@@ -1,4 +1,4 @@
-> “Have you tried turning it off… and throwing your computer through the window?”
+> “Have you tried turning it off… and throwing your computer through the window?” - Stuart
 
 # MVPs: Get Ready for These Most Valuable ~Players~ _Tools_!
   
