@@ -8,4 +8,4 @@
 
 4. enable use of avatars (search code for "avatars" and you will find relevant code)
 
-5. Clean up code to pass lint-staged, husky, and pre-commit hooks added, all files need to be cleaned to pass linter rules.
+5. Lint-staged, husky, and pre-commit hooks added. All files need to be cleaned to pass linter rules.
