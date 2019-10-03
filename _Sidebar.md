@@ -38,6 +38,10 @@
 * [Case Study: Two Common Warnings & Their Solutions](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#5-case-study-two-common-warnings--their-solutions)
 
 7. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
+* [Overview](https://github.com/eyecuelab/walkertreker/wiki/Debugging#1-overview)
+* [Using Expo's Remote Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#2-using-expos-remote-debugger)
+* [Using React-Native-Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#3-using-react-native-debugger)
+* [Installing/Running React-Native-Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#4-installing-and-running-react-native-debugger) 
 
 8. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
 
