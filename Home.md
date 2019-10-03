@@ -61,3 +61,5 @@ Background Fetch: on sdk 35 and 33
 16. The player has an option to leave the campaign during the staging, but the host does not. There is no option at all for leaving the campaign after it has started.
 17. The player can recover their account if they somehow lose access. 
 18. The account recovery and the player invite are done via a redirect link that Kim set up. This redirect is used only in development. It appears to work on Android, but not iOS. Look in the walkertrekker-api wiki for more information about the redirect and how to use it.
+
+### Check out the list of [To-Dos](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)!
