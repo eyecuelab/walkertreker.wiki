@@ -48,7 +48,7 @@ A quick overview: the 'remote' api is hosted on Heroku, and is the published ver
 **Go to the [walkertrekker-api wiki](https://github.com/eyecuelab/walkertrekker-api/wiki) to learn how to set up a local database and api**
 
 ### First Thing's First: 
-**Pre-requisite:** You need the ENV files for walkertreker and walkertrekker-api. **After that, ahead and**
+**Pre-requisite:** You need the ENV files for walkertreker and walkertrekker-api. **After that, go ahead and**
 1. Clone down Walkertreker and Walkertrekker-api. 
 2. Make a new branch off of master, npm install. 
 3. Drop in the relevant .env files to the respective projects
