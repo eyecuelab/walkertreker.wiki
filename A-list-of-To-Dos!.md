@@ -8,4 +8,5 @@
 
 4. enable use of avatars (search code for "avatars" and you will find relevant code)
 
-5. ...
+5. Deploying to App Store / Google Play
+--> This is no small deal
