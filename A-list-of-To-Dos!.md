@@ -9,3 +9,5 @@
 4. enable use of avatars (search code for "avatars" and you will find relevant code)
 
 5. Lint-staged, husky, and pre-commit hooks added. All files need to be cleaned to pass linter rules.
+
+6. Background task added with task manager scheduling, logic needed to get steps from phone, update server data, evaluate step count against daily step goal and "reach the safe-house" at the end of day.
