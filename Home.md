@@ -8,14 +8,14 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 **The spelling for the app's title is variable. Sometimes it is "walkertreker", sometimes it is "walkertrekker". Pay attention to that.**
 
 ## This Wiki Covers:
-* Setting Up Your Dev Environment
-* How to Serve the App with Expo
-* Things to Know about Creating a New Player
-* Things to Know about Managing Local State
-* Things to Know about ESLint, Husky and PropTypes
-* Something Not Working? Tips & Common Errors
-* Debugging
-* A List of To-Dos
+* [Setting Up Your Dev Environment](https://github.com/eyecuelab/walkertreker/wiki/Setting-up-Your-Dev-Environment)
+* [How to Serve the App with Expo](https://github.com/eyecuelab/walkertreker/wiki/Serve-It-Up!)
+* [Things to Know about Creating a New Player](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player)
+* [Things to Know about Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
+* [Things to Know about ESLint, Husky and PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint,-Husky-&-PropTypes)
+* [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+* [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
+* [A List of To-Dos](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
 
 # Current State of Affairs
 
