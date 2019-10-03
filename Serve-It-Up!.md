@@ -1,9 +1,10 @@
-# 1. Before your start
+# 1. Before you start
 
 ### Have you....
 * Set Up your Environment?
 * Npm Installed?
-* Set Your .env Endpoint to the Remote?
+* Set Your .env FRONT_END_ENDPOINT to the remote enpoint? 
+* Or, if you have your local api set up, set your .env FRONT_END_ENDPOINT to the local endpoint?
 
 # 2. `expo start`
 
