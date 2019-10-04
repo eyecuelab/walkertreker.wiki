@@ -17,6 +17,7 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 * [Things to Know about Creating a New Player](https://github.com/eyecuelab/walkertreker/wiki/Creating-A-New-Player)
 * [Things to Know about Managing Local State](https://github.com/eyecuelab/walkertreker/wiki/Managing-Local-State)
 * [Things to Know about ESLint, Husky and PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint,-Husky-&-PropTypes)
+* [BackgroundFetch and TaskManager](https://github.com/eyecuelab/walkertreker/wiki/Background-Fetch-&-Task-Manager#next-steps)
 * [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 * [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 * [A List of To-Dos](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
@@ -25,8 +26,7 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 
 **The big updates in the last internship are the following:** 
 * Upgrade to Expo SDK 35: allows for foregrounded iOS Push Notifications and better background-fetch support
-
-Background Fetch: on sdk 35 and 33
+* Background Fetch: is on sdk 35 and 33. Go [here](https://github.com/eyecuelab/walkertreker/wiki/Background-Fetch-&-Task-Manager#next-steps) for more information on the to-dos, branches, and resources/
 
 # Overview of the walkertreker/walkertrekker-api stack
 
