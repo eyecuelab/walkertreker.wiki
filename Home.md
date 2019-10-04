@@ -6,6 +6,8 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 
 **The hope is that if you follow along with this Wiki, step by step, you'll be pretty well off in terms of understanding this project. Check out [the walkertrekker-api Wiki](https://github.com/eyecuelab/walkertrekker-api/wiki) for everything about the back-end!**
 
+### The pictures throughout this wiki are linked to the `walkertreker` branch called `doc-pics`
+
 ## A Discrepancy to Note:
 **The spelling for the app's title is variable. Sometimes it is "walkertreker", sometimes it is "walkertrekker". Pay attention to that.**
 
