@@ -30,17 +30,21 @@
 * [ESLint & Husky](https://github.com/eyecuelab/walkertreker/wiki/ESLint,-Husky-&-PropTypes#1-eslint--husky)
 * [PropTypes](https://github.com/eyecuelab/walkertreker/wiki/ESLint,-Husky-&-PropTypes#2-proptypes)
 
-6. [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
+6. [Background Fetch & Task Manager](https://github.com/eyecuelab/walkertreker/wiki/Background-Fetch-&-Task-Manager)
+* [Overview](https://github.com/eyecuelab/walkertreker/wiki/Background-Fetch-&-Task-Manager)
+* [Next Steps](https://github.com/eyecuelab/walkertreker/wiki/Background-Fetch-&-Task-Manager#next-steps)
+
+7. [Something Not Working? Tips & Common Errors](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors)
 * [Reload JS / Try Again](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#1-above-all-else)
 * [Delete, Reinstall, Restart](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#2-fixing-mystery-bugs)
 * [Check Your Endpoints](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#3-check-your-endpoints)
 * [Getting a Fresh Bundle for Expo: `expo start -c`](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#4-getting-a-fresh-bundle-for-expo)
 * [Case Study: Two Common Warnings & Their Solutions](https://github.com/eyecuelab/walkertreker/wiki/Something-Not-Working%3F-Common-Errors#5-case-study-two-common-warnings--their-solutions)
 
-7. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
+8. [Debugging](https://github.com/eyecuelab/walkertreker/wiki/Debugging)
 * [Overview](https://github.com/eyecuelab/walkertreker/wiki/Debugging#1-overview)
 * [Using Expo's Remote Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#2-using-expos-remote-debugger)
 * [Using React-Native-Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#3-using-react-native-debugger)
 * [Installing/Running React-Native-Debugger](https://github.com/eyecuelab/walkertreker/wiki/Debugging#4-installing-and-running-react-native-debugger) 
 
-8. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
+9. [A list of To-Dos!](https://github.com/eyecuelab/walkertreker/wiki/A-list-of-To-Dos!)
