@@ -21,7 +21,8 @@ This wiki is intended for EyeCue Lab interns working on the Walkertreker project
 
 # Current State of Affairs
 
-Expo SDK 35: iOS Push Notifications foregrounded
+**The big updates in the last internship are the following:** 
+* Upgrade to Expo SDK 35: allows for foregrounded iOS Push Notifications and better background-fetch support
 
 Background Fetch: on sdk 35 and 33
 
