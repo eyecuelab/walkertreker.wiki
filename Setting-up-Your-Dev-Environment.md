@@ -31,7 +31,7 @@ Use an emulator/simulator! There's a variety of tools out there for emulating ip
 1. Developing on an emulator is much slower than on a physical device.
 2. Testing the following functions is limited or impossible: background fetch, push notifications and others. Keep in mind what you are working on before working with an emulator.
 3. Setting up an emulator is not entirely straightforward - find a good guide online that can take you through the process. 
-4. You're emulator will need to be connected with Expo-client in some way, shape or form! 
+4. Youe emulator will need to be connected with Expo-client in some way, shape or form! 
 
 **Tools to checkout**
 1. GenyMotion is a light-weight emulating tool that was suggested to us by a few EyeCue Lab devs.
