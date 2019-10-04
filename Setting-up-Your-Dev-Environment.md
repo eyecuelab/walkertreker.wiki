@@ -45,7 +45,7 @@ Use an emulator/simulator! There's a variety of tools out there for emulating ip
 ## 3. Connect to the api: remote or local
 A quick overview: the 'remote' api is hosted on Heroku, and is the published version of the Github repo @ eyecuelab/walkertrekker-api and it's corresponsing PostgreSQL database. The 'local' api will be one that you set up and run off of a local copy of the 'walkertrekker-api' repo and a copy of the PostgreSQL database. As you will learn, the FRONT_END_ENPOINT in the .env file of walkertreker is what points to either the remote api, or a local api. 
 
-**Go to the [walkertrekker-api wiki](https://github.com/eyecuelab/walkertrekker-api/wiki) to learn how to set up a local database and api**
+**Go to the [walkertrekker-api wiki](https://github.com/eyecuelab/walkertrekker-api/wiki/Setting-Up-Your-Dev-Environment) to learn how to set up a local database and api**
 
 ### First Thing's First: 
 **Pre-requisite:** You need the ENV files for walkertreker and walkertrekker-api. **After that, go ahead and**
