@@ -26,3 +26,5 @@ BackgroundFetch.registerTaskAsync(taskName, {
   startOnBoot: true
 }).then(() => BackgroundFetch.setMinimumIntervalAsync(60));
 ```
+
+The object that is registered with the background task is used for Android settings. minimumInterval defaults to an average of every 10-15 minutes, stopOnTerminate defaults to _true_, and startOnBoot defaults to _false_ so these must be changed to start and then keep the process continuously running in the background. After the task is registered, .setMinimumIntervalAsync() must be called or there will be problems with iOS systems. 
